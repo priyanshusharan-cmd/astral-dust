@@ -20,7 +20,8 @@
 <a href="#-features">FEATURES</a> &nbsp;✦&nbsp;
 <a href="#-how-it-works">HOW IT WORKS</a> &nbsp;✦&nbsp;
 <a href="#-download">DOWNLOAD</a> &nbsp;✦&nbsp;
-<a href="#-run-it-locally">RUN LOCALLY</a>
+<a href="#-run-it-locally">RUN LOCALLY</a> &nbsp;✦&nbsp;
+<a href="docs/USER_MANUAL.md">USER MANUAL</a>
 </sub>
 </div>
 
@@ -272,7 +273,7 @@ The server reads `PORT` from the environment. Webcams need a secure context, so 
 
 <br/>
 
-Crafted by **[Priyanshu Sharan](https://github.com/priyanshusharan-cmd)** &nbsp;·&nbsp; Released under the [MIT License](LICENSE)
+Crafted by **[Priyanshu Sharan](https://github.com/priyanshusharan-cmd)** &nbsp;·&nbsp; Released under the [MIT License](LICENSE) &nbsp;·&nbsp; [User manual](docs/USER_MANUAL.md) &nbsp;·&nbsp; [Privacy](docs/PRIVACY_POLICY.md) &nbsp;·&nbsp; [Terms](docs/TERMS_AND_CONDITIONS.md)
 
 <sub>If Astral Dust made you smile, a ⭐ helps other people find it.</sub>
 
